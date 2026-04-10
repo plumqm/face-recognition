@@ -2,8 +2,16 @@
 
 [English Version Below](#english-version)
 
-欢迎查看本项目！本项目提供了一套基于Python的人脸识别系统代码，支持人脸录入、特征提取、签到考勤等功能。
-出于隐私保护，本开源仓库**不包含**任何真实的人脸照片数据和预训练模型。你可以非常方便地使用你自己的照片来运行和测试代码。
+## 📑 关于本项目 (About)
+欢迎查看本项目！这是一个基于 Python 的人脸识别 C/S 系统开源项目。如果你的需求是搭建一套能够运行人脸检测、特征提取、特征入库与身份匹配的人脸识别系统，你可以直接 **Fork 或是 Clone** 本仓库进行调用与二次开发。
+
+本项目主要具备以下特性：
+* **核心算法**：集成 YOLOv5-face 进行高精度人脸特征定位，同时结合传统/深度特征提取方法捕获人脸特征信息。
+* **数据交互**：使用轻量级的 SQLite 数据库完成特征和身份信息的数据读写、更新及管理。
+* **客户端交互**：通过 PyQt5 提供可交互的前端界面，支持班级照片的批量入库、单张照片验证及合照多人同时识别。
+* **开发模式**：开发过程中引入了 Vibecoding（AI 辅助编程）完成大量的重复性质工程代码与前端界面搭建；而在系统架构设计、业务逻辑拆解、关键算法流程实现及最终的识别效果打分评估方面，均进行了人工深度设计与分析验证。
+
+> **⚠️ 隐私声明：** 出于隐私保护，本开源仓库**不包含**任何真实的班级人员数据和预训练大模型权重。你可以非常方便地使用自己的测试照片来运行系统库。
 
 ## 🚀 如何开始 (Getting Started)
 
@@ -62,8 +70,16 @@ python project/1/set_table.py
 <a name="english-version"></a>
 # English Version
 
-Welcome to this project! This repository provides a Python-based face recognition system, supporting functionalities such as face enrollment, feature extraction, and attendance tracking.
-For privacy reasons, this open-source repository **does not contain** any real face photo data or specific pre-trained bulks. You can easily plug in your own photos to run and test the code.
+## 📑 About This Project
+Welcome to this project! This is an open-source Python-based Face Recognition Client/Server (C/S) system. The core workflow covers face detection, feature extraction, database feature enrollment, and identity matching. If you are looking to build and deploy a facial recognition system, you can easily **Fork or Clone** this repository for direct usage or secondary customization.
+
+Key project features include:
+* **Core Algorithms:** Integrates YOLOv5-face for high-precision face detection and utilizes traditional/deep learning feature extraction routines.
+* **Data Management:** Employs lightweight SQLite to handle database operations for facial features and individual identities.
+* **Interactive UI:** Provides a graphical client interface built with PyQt5, supporting batch photo enrollment, single image recognition, and group photo multi-face recognition.
+* **Development Paradigm:** During development, *Vibecoding* (AI-assisted programming) was utilized to handle repetitive engineering boilerplate and UI layouts, while the core C/S architecture, business logic decomposition, critical algorithmic pipelines, and performance evaluations were meticulously designed and verified by hand.
+
+> **⚠️ Privacy Disclaimer:** For privacy reasons, this open-source repository **does not contain** any real class photo datasets or specific pre-trained bulk weight models. You can seamlessly plug in your own image datasets to safely run and test the code (see usage instructions below).
 
 ## 🚀 Getting Started
 
