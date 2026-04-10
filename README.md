@@ -9,7 +9,7 @@
 * **核心算法**：集成 YOLOv5-face 进行高精度人脸特征定位，同时结合传统/深度特征提取方法捕获人脸特征信息。
 * **数据交互**：使用轻量级的 SQLite 数据库完成特征和身份信息的数据读写、更新及管理。
 * **客户端交互**：通过 PyQt5 提供可交互的前端界面，支持班级照片的批量入库、单张照片验证及合照多人同时识别。
-* **开发模式**：开发过程中引入了 Vibecoding（AI 辅助编程）完成大量的重复性质工程代码与前端界面搭建；而在系统架构设计、业务逻辑拆解、关键算法流程实现及最终的识别效果打分评估方面，均进行了人工深度设计与分析验证。
+* **开发模式**：开发过程中引入了 Vibecoding（AI 辅助编程）快速完成工程界面的搭建，同时保留了对系统架构与核心算法流程的精细人工设计与打磨。
 
 > **⚠️ 隐私声明：** 出于隐私保护，本开源仓库**不包含**任何真实的班级人员数据和预训练大模型权重。你可以非常方便地使用自己的测试照片来运行系统库。
 
@@ -77,7 +77,7 @@ Key project features include:
 * **Core Algorithms:** Integrates YOLOv5-face for high-precision face detection and utilizes traditional/deep learning feature extraction routines.
 * **Data Management:** Employs lightweight SQLite to handle database operations for facial features and individual identities.
 * **Interactive UI:** Provides a graphical client interface built with PyQt5, supporting batch photo enrollment, single image recognition, and group photo multi-face recognition.
-* **Development Paradigm:** During development, *Vibecoding* (AI-assisted programming) was utilized to handle repetitive engineering boilerplate and UI layouts, while the core C/S architecture, business logic decomposition, critical algorithmic pipelines, and performance evaluations were meticulously designed and verified by hand.
+* **Development Paradigm:** Built utilizing *Vibecoding* (AI-assisted programming) to rapidly scaffold UI and repetitive codebase elements, while the core architecture and algorithmic pipelines are carefully hand-crafted and optimized.
 
 > **⚠️ Privacy Disclaimer:** For privacy reasons, this open-source repository **does not contain** any real class photo datasets or specific pre-trained bulk weight models. You can seamlessly plug in your own image datasets to safely run and test the code (see usage instructions below).
 
@@ -132,3 +132,4 @@ python project/1/set_table.py
 ### 4. Project Structure Overview
 * Directories like project/1, project/2, project/3, and project/4 contain scripts from different stages and variants of the system.
 * Key scripts typically involve database initialization (set_table.py), feature extraction to database (计算特征值并存入数据库.py), and UI tests. Feel free to explore specific subfolders based on your requirements.
+
