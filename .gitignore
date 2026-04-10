@@ -1,0 +1,50 @@
+# Ignore photo directories
+软工照片*
+软一软三照片*
+
+# Ignore image files
+*.jpg
+*.jpeg
+*.png
+*.bmp
+
+# Ignore database files (contains privacy text and features)
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# You can optionally ignore model files if they are too large for GitHub
+# *.pt
+
+# Ignore large model and binary artifacts
+*.pt
+*.dat
+*.bz2
+*.bin
+*.pkl
+*.mat
+*.so
+*.o
+
+# Ignore non-code large documents/datasets
+*.pdf
+*.zip
+*.docx
+1111111111/
+新建文件夹/
+
+# Ignore notebook scratch files and temporary scripts/logs
+*.ipynb
+push.out
+replace_paths.py
+
+# Ignore IDE and build artifacts
+.idea/
+build/
